@@ -11,24 +11,253 @@
 [INFO] skip non existing resourceDirectory /Users/tuguldur/Downloads/lab12-fsm/src/main/resources
 [INFO] 
 [INFO] --- compiler:3.16.0:compile (default-compile) @ lab12-fsm ---
-[INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 1 source file with javac [debug release 17] to target/classes
+[INFO] Nothing to compile - all classes are up to date.
 [INFO] 
 [INFO] --- resources:3.5.0:testResources (default-testResources) @ lab12-fsm ---
 [INFO] skip non existing resourceDirectory /Users/tuguldur/Downloads/lab12-fsm/src/test/resources
 [INFO] 
 [INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ lab12-fsm ---
-[INFO] Recompiling the module because of changed dependency.
+[INFO] Recompiling the module because of changed source code.
 [INFO] Compiling 1 source file with javac [debug release 17] to target/test-classes
 [INFO] 
 [INFO] --- surefire:3.2.5:test (default-test) @ lab12-fsm ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running mn.edu.must.sqat.ExplorerTest
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=0, sequence=[REFILL, INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK, REFILL, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=6, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[EJECT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=4, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, EJECT_COIN, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, INSERT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK, INSERT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK, EJECT_COIN], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK, REFILL], violation=I3 (hasCoin == true <=> state == READY) (state=IDLE, gumballs=2, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, EJECT_COIN, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+VIOLATION: initGumballs=1, sequence=[TURN_CRANK, TURN_CRANK, TURN_CRANK, INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+Total executions: 4095
+Violations count: 196
+Shortest counterexample: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true)
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.030 s <<< FAILURE! -- in mn.edu.must.sqat.ExplorerTest
+[ERROR] mn.edu.must.sqat.ExplorerTest.testBoundedModelChecking -- Time elapsed: 0.021 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Invariant violations found! Shortest counterexample: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true) ==> expected: <0> but was: <196>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at mn.edu.must.sqat.ExplorerTest.testBoundedModelChecking(ExplorerTest.java:53)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ExplorerTest.testBoundedModelChecking:53 Invariant violations found! Shortest counterexample: initGumballs=1, sequence=[INSERT_COIN, TURN_CRANK], violation=I3 (hasCoin == true <=> state == READY) (state=SOLD_OUT, gumballs=0, hasCoin=true) ==> expected: <0> but was: <196>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
 [INFO] ------------------------------------------------------------------------
 [ERROR] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  6.116 s
-[INFO] Finished at: 2026-12-08T15:54:10+08:00
+[INFO] Total time:  1.518 s
+[INFO] Finished at: 2026-12-08T15:55:36+08:00
 [INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project lab12-fsm: No tests matching pattern "ExplorerTest" were executed! (Set -Dsurefire.failIfNoSpecifiedTests=false to ignore this error.) -> [Help 1]
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project lab12-fsm: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /Users/tuguldur/Downloads/lab12-fsm/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
 [ERROR] 
 [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
 [ERROR] Re-run Maven using the -X switch to enable full debug logging.
